@@ -4,7 +4,7 @@ A small chatbot for testing retrieval-augmented generation and the usual structu
 
 It answers questions from `content/corpus/`, a handful of notes on RAG and LLM patterns, using Claude (`claude-opus-5-5`).
 
-> **Shared for reference.** This repository is public so others can read how the pieces fit together. There is no public hosted demo: every chat turn calls a paid model API, so the live deployment is kept private to keep hosting and API costs under control. To try it, run it locally with your own Anthropic API key (see below); usage is billed to your account.
+> **Shared for reference.** This repository is public so others can read how the pieces fit together. There is no public hosted demo: every chat turn calls a paid model API, so the live deployment is kept private to keep hosting and API costs under control. To try it, run it locally with your own API key (see below); usage is billed to your account.
 
 ## Setup
 
