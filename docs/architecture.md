@@ -22,7 +22,7 @@ flowchart LR
 | Agent | `agent/runner.py` | Manual tool-use loop with refusal, pause and max-turn handling |
 | Tools | `tools/` | Tool protocol and the knowledge-base search tool |
 | Index | `index/` | Chunking, embedding, vector store, ingest |
-| Client | `clients/claude.py` | The only module that talks to the Anthropic API |
+| Client | `clients/claude.py` | The only module that talks to the model API |
 | Safety | `safety/` | Post-generation checks: citations must point at retrieved passages |
 | Pipeline | `pipeline.py` | Wires the layers together for one turn |
 | Handler | `handler.py` | FastAPI app |

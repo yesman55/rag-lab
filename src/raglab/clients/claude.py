@@ -1,3 +1,4 @@
+import os
 from typing import Protocol
 
 import anthropic
@@ -19,8 +20,8 @@ class MessagesClient(Protocol):
 class ClaudeClient:
     def __init__(self, settings: Settings, client: anthropic.Anthropic | None = None) -> None:
         self._settings = settings
-        # Resolves credentials from ANTHROPIC_API_KEY or an `ant auth login` profile.
-        self._client = client or anthropic.Anthropic()
+        # RAGLAB_API_KEY if set; otherwise the SDK resolves its own default credentials.
+        self._client = client or anthropic.Anthropic(api_key=os.environ.get("RAGLAB_API_KEY"))
 
     def create(
         self, *, system: str, messages: list[BetaMessageParam], tools: list[BetaToolParam]

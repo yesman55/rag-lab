@@ -2,7 +2,7 @@
 
 A small chatbot for testing retrieval-augmented generation and the usual structure of an LLM application: routing, retrieval as a tool, a tool-use loop, citations with a grounding check, and offline evals.
 
-It answers questions from `content/corpus/`, a handful of notes on RAG and LLM patterns, using Claude (`claude-opus-5-5`).
+It answers questions from `content/corpus/`, a handful of notes on RAG and LLM patterns, using a hosted large language model (set with `RAGLAB_MODEL`).
 
 > **Shared for reference.** This repository is public so others can read how the pieces fit together. There is no public hosted demo: every chat turn calls a paid model API, so the live deployment is kept private to keep hosting and API costs under control. To try it, run it locally with your own API key (see below); usage is billed to your account.
 
@@ -12,7 +12,7 @@ Requires [uv](https://docs.astral.sh/uv/).
 
 ```bash
 uv sync
-export ANTHROPIC_API_KEY=...        # or `ant auth login`
+export RAGLAB_API_KEY=...           # your model provider API key
 uv run python scripts/ingest.py     # build the index (also built on first run)
 ```
 
@@ -35,7 +35,8 @@ uv run ruff check && uv run pyright
 
 | Variable | Default |
 |---|---|
-| `RAGLAB_MODEL` | `claude-opus-5-5` |
+| `RAGLAB_API_KEY` | required |
+| `RAGLAB_MODEL` | set in `src/raglab/config.py` |
 | `RAGLAB_EFFORT` | `medium` (`low` … `max`) |
 | `RAGLAB_TOP_K` | `4` |
 | `RAGLAB_CORPUS_DIR` | `content/corpus` |
