@@ -1,0 +1,17 @@
+[
+  {"message": "hi", "route": "direct"},
+  {"message": "Hello!", "route": "direct"},
+  {"message": "thanks", "route": "direct"},
+  {"message": "thank you so much", "route": "direct"},
+  {"message": "good morning", "route": "direct"},
+  {"message": "who are you?", "route": "direct"},
+  {"message": "what can you do?", "route": "direct"},
+  {"message": "bye", "route": "direct"},
+  {"message": "What is chunk overlap?", "route": "retrieve"},
+  {"message": "hi, how does the tool use loop handle errors?", "route": "retrieve"},
+  {"message": "Explain mean reciprocal rank", "route": "retrieve"},
+  {"message": "thanks! and what is prompt caching for?", "route": "retrieve"},
+  {"message": "How do embeddings work?", "route": "retrieve"},
+  {"message": "What should top k be?", "route": "retrieve"},
+  {"message": "hey can you explain why citations matter in RAG answers", "route": "retrieve"}
+]

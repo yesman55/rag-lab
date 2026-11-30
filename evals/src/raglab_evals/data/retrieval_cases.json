@@ -1,0 +1,23 @@
+[
+  {"question": "What is retrieval-augmented generation?", "relevant_sources": ["rag-basics"]},
+  {"question": "Why would an app use RAG instead of retraining the model?", "relevant_sources": ["rag-basics"]},
+  {"question": "What happens in the indexing phase versus the answering phase?", "relevant_sources": ["rag-basics"]},
+  {"question": "What is agentic RAG?", "relevant_sources": ["rag-basics"]},
+  {"question": "How big should chunks be?", "relevant_sources": ["chunking"]},
+  {"question": "Why do consecutive chunks overlap?", "relevant_sources": ["chunking"]},
+  {"question": "How are chunk ids formed?", "relevant_sources": ["chunking"]},
+  {"question": "What does cosine similarity measure?", "relevant_sources": ["embeddings-and-retrieval"]},
+  {"question": "What is the trade-off when raising top k?", "relevant_sources": ["embeddings-and-retrieval"]},
+  {"question": "Why is the hashing embedder lexical rather than semantic?", "relevant_sources": ["embeddings-and-retrieval"]},
+  {"question": "When do you need a vector database?", "relevant_sources": ["embeddings-and-retrieval"]},
+  {"question": "How does the tool use loop work?", "relevant_sources": ["tool-use-loop"]},
+  {"question": "What should happen when a tool fails?", "relevant_sources": ["tool-use-loop"]},
+  {"question": "Why send all tool results in one message?", "relevant_sources": ["tool-use-loop"]},
+  {"question": "What does a strict tool schema guarantee?", "relevant_sources": ["tool-use-loop"]},
+  {"question": "What is recall at k?", "relevant_sources": ["evaluation"]},
+  {"question": "How is mean reciprocal rank calculated?", "relevant_sources": ["evaluation"]},
+  {"question": "Why does the router need its own evals?", "relevant_sources": ["evaluation"]},
+  {"question": "How does the grounding check use citations?", "relevant_sources": ["prompting-and-safety", "chunking"]},
+  {"question": "What is a refusal stop reason?", "relevant_sources": ["prompting-and-safety"]},
+  {"question": "How does prompt caching reduce cost?", "relevant_sources": ["prompting-and-safety"]}
+]
